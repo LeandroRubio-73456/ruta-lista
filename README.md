@@ -1,50 +1,43 @@
 # Ruta Lista
 
-Simulador para dropshippers que ayuda a estimar el margen de un producto y una ruta antes de despachar.
+Simulador para dropshippers que estima el margen de un producto y una ruta de entrega antes de despachar.
 
 ## Qué hace
 
-Permite cambiar el precio de venta, el costo del producto, la publicidad, el flete y la tasa de entrega supuesta. Con esos valores calcula el margen esperado por intento, el punto de equilibrio y el costo estimado de los envíos fallidos.
+Ruta Lista permite comparar productos y transportadoras con cifras de demostración, ajustar costos y supuestos de entrega, y observar cómo cambian el margen y el punto de equilibrio. También permite guardar escenarios en el navegador e importar manualmente respuestas JSON consultadas con el MCP de Dropi.
 
 ## Funciones principales
 
-- Comparación de productos y transportadoras con cifras de demostración.
-- Cálculo de margen, costo de devoluciones y punto de equilibrio.
-- Escenarios de impacto y una simulación ilustrativa de 260 lotes.
-- Bitácora de escenarios guardada en el navegador.
-- Importación manual de cifras que se consultaron con el MCP de Dropi.
+- Comparación de productos y transportadoras para una ruta.
+- Cálculo de utilidad esperada, costo de intentos fallidos y tasa mínima de equilibrio.
+- Simulación ilustrativa de lotes para visualizar variaciones entre escenarios.
+- Bitácora local de escenarios e importación manual de datos JSON del MCP.
 
 ## Tecnologías
 
-React 19 · Vite 8 · JavaScript · Lucide
+JavaScript · React 19 · Vite 8 · Lucide
 
 ## Desarrollo local
 
 Requisitos: Node.js 20.19 o superior, o 22.12 o superior.
 
 ```bash
+git clone <URL-del-repositorio>
+cd ruta-lista
 npm install
 npm run dev
 ```
 
-Para revisar el código y compilar:
+## Decisiones técnicas
+
+- La importación MCP es manual: la autorización de ChatGPT no se comparte con esta aplicación.
+- La bitácora se guarda en el navegador mediante `localStorage`; los escenarios no se envían a un servidor.
+
+## Pruebas y alcance
+
+Los productos, el stock, las tarifas y las tasas son datos de demostración. La tasa de entrega es un supuesto editable y la simulación no predice ventas reales ni garantiza utilidad. La aplicación no consulta Dropi directamente ni crea órdenes.
 
 ```bash
 npm run lint
 npm run build
 ```
-
-## Despliegue
-
-El proyecto está preparado para Vercel. Importa el repositorio de GitHub como un proyecto Vite; el comando de compilación es `npm run build` y la carpeta publicada es `dist`.
-
-## Alcance y decisiones
-
-- La aplicación es un frontend sin backend. No inicia sesión ni consulta Dropi directamente.
-- La conexión con el MCP es manual: consulta Dropi desde tu asistente, copia la respuesta JSON y pégala en la aplicación. La autorización de ChatGPT no se comparte con Vercel.
-- Los productos, el stock, las tarifas, los tiempos y las tasas de las transportadoras son datos de demostración. La tasa de entrega es un supuesto editable, no una predicción de Dropi.
-- La simulación de lotes ilustra variabilidad alrededor de ese supuesto; no pronostica ventas ni garantiza utilidad.
-- El cálculo supone que un producto fallido vuelve al inventario del proveedor. Confirma las condiciones de devolución y los cargos de tu operación.
-- No se crean órdenes ni se muestran datos de compradores.
-
-
