@@ -1,0 +1,348 @@
+/* Escala legible: amplía la información sin convertir el tablero en una pared de texto. */
+@media (min-width: 1151px) {
+  .sidebar { width: 272px; }
+  .main { width: calc(100% - 272px); margin-left: 272px; padding-right: 44px; padding-left: 44px; }
+}
+
+@media (min-width: 701px) and (max-width: 1150px) {
+  .sidebar { width: 224px; }
+  .main { width: calc(100% - 224px); margin-left: 224px; padding-right: 22px; padding-left: 22px; }
+}
+
+@media (min-width: 701px) {
+  .brand { padding-bottom: 38px; }
+  .brand b { font-size: 22px; }
+  .brand small { font-size: 9px; }
+  .side-label { font-size: 10px; }
+  .nav-link { min-height: 46px; font-size: 13px; }
+  .side-status>b, .side-status button { font-size: 11px; }
+  .side-status p, .side-user small { font-size: 10px; }
+  .side-user b { font-size: 11px; }
+  .topbar { height: 72px; font-size: 12px; }
+  .source-pill { min-height: 32px; font-size: 9px; }
+  .square-button { width: 38px; height: 38px; }
+  .page-title { margin-bottom: 25px; }
+  .eyebrow { font-size: 10px; }
+  .page-title h1 { font-size: 42px; }
+  .page-title p { font-size: 14px; }
+  .button-dark, .button-light { min-height: 44px; padding: 11px 16px; font-size: 13px; }
+  .metrics { gap: 14px; margin-bottom: 19px; }
+  .metric { min-height: 116px; padding: 17px 18px; }
+  .metric>small { font-size: 12px; }
+  .metric>b { font-size: 27px; }
+  .metric>span { font-size: 10px; }
+  .workspace { gap: 18px; }
+  .left-column, .right-column { gap: 17px; }
+  .left-column>.panel { padding: 20px 21px; }
+  .panel-header { gap: 11px; margin-bottom: 17px; }
+  .panel-header>span { font-size: 10px; }
+  .panel-header>i { width: 31px; height: 31px; }
+  .panel-header b { font-size: 15px; }
+  .panel-header small { font-size: 11px; }
+  .product-grid { gap: 9px; margin-bottom: 16px; }
+  .product-choice { min-height: 58px; padding: 9px; gap: 9px; }
+  .product-icon { width: 37px; height: 37px; font-size: 10px; }
+  .product-name b { font-size: 11px; }
+  .product-name small { font-size: 9px; }
+  .product-cost { font-size: 11px; }
+  .product-cost small { font-size: 8px; }
+  .fields { gap: 12px; }
+  .fields.two { margin-top: 17px; }
+  .field>small { font-size: 11px; margin-bottom: 7px; }
+  .field>span { min-height: 42px; padding: 0 10px; }
+  .field>span i { font-size: 12px; }
+  .field input { font-size: 13px; }
+  .field>em { font-size: 9px; }
+  .route-line { gap: 11px; padding-bottom: 17px; }
+  .place { height: 58px; padding: 0 11px; gap: 9px; }
+  .place small { font-size: 8px; }
+  .place b, .place select { font-size: 12px; }
+  .carrier-heading { margin-bottom: 10px; }
+  .carrier-heading b { font-size: 12px; }
+  .carrier-heading small { font-size: 10px; }
+  .carrier-heading>span { font-size: 8px; }
+  .carrier-list { gap: 8px; }
+  .carrier-row { min-height: 48px; padding: 9px; gap: 10px; }
+  .carrier-logo { width: 31px; height: 31px; font-size: 9px; }
+  .carrier-detail>b { font-size: 11px; }
+  .carrier-detail em { font-size: 7px; }
+  .carrier-detail small { font-size: 9px; }
+  .carrier-freight, .carrier-margin { font-size: 11px; }
+  .carrier-freight small, .carrier-margin small { font-size: 8px; }
+  .stock-box { padding: 8px 10px; }
+  .stock-box small { font-size: 8px; }
+  .stock-box b { font-size: 10px; }
+  .stock-box span { font-size: 9px; }
+  .inline-note { padding: 10px; font-size: 10px; }
+  .decision-card { padding: 20px; }
+  .decision-header>span { width: 36px; height: 36px; }
+  .decision-header small { font-size: 9px; }
+  .decision-header>b { font-size: 8px; }
+  .decision-card h2 { font-size: 26px; }
+  .decision-card>p { font-size: 11px; }
+  .lot-total { padding: 15px 0; margin: 15px 0; }
+  .lot-total small { font-size: 8px; }
+  .lot-total strong { font-size: 32px; }
+  .lot-total span { font-size: 10px; }
+  .breakeven>div:first-child, .unit-breakdown>div { font-size: 10px; }
+  .breakeven>small { font-size: 9px; }
+  .unit-breakdown b { font-size: 10px; }
+  .forecast { padding: 17px; }
+  .forecast-title>b { font-size: 12px; }
+  .forecast-title>span { font-size: 7px; }
+  .forecast>p { font-size: 10px; }
+  .forecast-range { padding: 11px; }
+  .forecast-range>div small { font-size: 7px; }
+  .forecast-range>div b { font-size: 15px; }
+  .forecast-range>div span, .histogram-caption, .caveat { font-size: 9px; }
+  .mcp-bridge { padding: 14px; gap: 11px; }
+  .mcp-bridge>span { width: 32px; height: 32px; }
+  .mcp-bridge b { font-size: 11px; }
+  .mcp-bridge p { font-size: 9px; }
+  .import-confirm, .import-badge { font-size: 10px; }
+  .mcp-quote { padding: 10px; }
+  .mcp-quote b { font-size: 10px; }
+  .mcp-quote small { font-size: 9px; }
+  .mcp-quote strong { font-size: 12px; }
+  .impact-hero { min-height: 176px; padding: 28px 32px; }
+  .impact-hero>small { font-size: 9px; }
+  .impact-hero>strong { font-size: 44px; }
+  .impact-hero>p { font-size: 11px; }
+  .impact-card { padding: 18px; }
+  .impact-card>small { font-size: 11px; }
+  .impact-card>b { font-size: 24px; }
+  .impact-card>p { font-size: 10px; }
+  .table-panel { padding: 20px; }
+  .scenario-row { font-size: 10px; padding: 14px 8px; }
+  .scenario-row.headings { font-size: 8px; }
+  .scenario-row>b { font-size: 10px; }
+  .footnote, .local-note { font-size: 10px; }
+  .history-row { padding: 16px; gap: 17px; }
+  .history-name>b { font-size: 12px; }
+  .history-name small, .stat b { font-size: 10px; }
+  .stat small { font-size: 7px; }
+  .method-card { padding: 18px; min-height: 185px; }
+  .method-card>b { font-size: 12px; }
+  .method-card>p { font-size: 10px; }
+  .method-card>span { font-size: 8px; }
+  .formula-card { padding: 18px; }
+  .formula-card>div b, .privacy-card b, .safety-card b { font-size: 11px; }
+  .formula-card>div small, .formula-card>p, .privacy-card p, .safety-card p { font-size: 9px; }
+  .formula-card>strong { font-size: 15px; }
+  .safety-card a { font-size: 9px; }
+  .importer { padding: 19px; }
+  .importer-head h2 { font-size: 18px; }
+  .importer-head p { font-size: 10px; }
+  .importer textarea { min-height: 120px; font-size: 11px; }
+  footer { font-size: 8px; }
+  .source-confirm { font-size: 10px; }
+}
+
+@media (max-width: 700px) {
+  .sidebar { position: sticky; top: 0; z-index: 20; width: 100%; height: auto; padding: 9px 12px 7px; gap: 7px; }
+  .brand { padding: 0; gap: 9px; }
+  .brand-mark { width: 36px; height: 36px; }
+  .brand b { font-size: 19px; }
+  .brand small { font-size: 8px; }
+  .side-label { display: none; }
+  .sidebar nav { display: flex; overflow-x: auto; gap: 5px; padding-bottom: 2px; scrollbar-width: none; }
+  .sidebar nav::-webkit-scrollbar { display: none; }
+  .nav-link { flex: 0 0 auto; min-height: 39px; padding: 8px 10px; gap: 7px; font-size: 11px; white-space: nowrap; }
+  .nav-link svg { width: 15px; height: 15px; }
+  .side-spacer, .side-status, .side-user { display: none; }
+  .main { margin: 0; width: 100%; padding: 0 13px 18px; }
+  .topbar { height: 52px; margin-bottom: 16px; font-size: 10px; }
+  .top-actions { gap: 7px; }
+  .source-pill { min-height: 27px; padding: 0 7px; font-size: 7px; }
+  .square-button { width: 34px; height: 34px; }
+  .page-title { align-items: flex-start; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+  .eyebrow { font-size: 9px; }
+  .page-title h1 { font-size: 32px; letter-spacing: -1px; }
+  .page-title p { font-size: 12px; line-height: 1.55; }
+  .page-title>.button-dark { align-self: stretch; }
+  .button-dark, .button-light { min-height: 42px; font-size: 12px; }
+  .metrics { grid-template-columns: 1fr; gap: 7px; margin-bottom: 10px; }
+  .metric { min-height: 62px; padding: 9px 11px; display: grid; grid-template-columns: 29px minmax(0,1fr) auto; grid-template-rows: auto auto; align-items: center; gap: 2px 9px; }
+  .metric>i { position: static; display: grid; grid-column: 1; grid-row: 1 / 3; width: 28px; height: 28px; }
+  .metric>small { grid-column: 2; grid-row: 1; min-height: 0; font-size: 10px; }
+  .metric>b { grid-column: 3; grid-row: 1; font-size: 17px; margin: 0; white-space: nowrap; }
+  .metric>span { grid-column: 2 / 4; grid-row: 2; font-size: 9px; }
+  .workspace, .left-column, .right-column { gap: 10px; }
+  .left-column>.panel { padding: 15px 13px; }
+  .panel-header { gap: 8px; margin-bottom: 12px; }
+  .panel-header>span { font-size: 8px; }
+  .panel-header>i { width: 27px; height: 27px; }
+  .panel-header b { font-size: 13px; }
+  .panel-header small { font-size: 10px; line-height: 1.45; }
+  .product-grid { grid-template-columns: 1fr; gap: 6px; }
+  .product-choice { min-height: 50px; padding: 7px; }
+  .product-icon { width: 32px; height: 32px; font-size: 9px; }
+  .product-name b { font-size: 10px; }
+  .product-name small { font-size: 8px; }
+  .product-cost { display: block; font-size: 10px; }
+  .product-cost small { font-size: 7px; }
+  .fields { gap: 8px; }
+  .fields.three { grid-template-columns: 1fr 1fr; }
+  .fields.three>.field:first-child { grid-column: span 2; }
+  .fields.two { grid-template-columns: 1fr 1fr; margin-top: 12px; }
+  .field>small { font-size: 9px; line-height: 1.3; }
+  .field>span { min-height: 40px; padding: 0 8px; }
+  .field>span i, .field input { font-size: 12px; }
+  .field>em { font-size: 8px; }
+  .route-line { gap: 5px; }
+  .place { height: 49px; padding: 0 7px; gap: 5px; }
+  .place b, .place select { font-size: 9px; }
+  .place small { font-size: 6px; }
+  .route-path { flex-basis: 24px; gap: 2px; }
+  .route-path>i { width: 3px; height: 3px; }
+  .route-path svg { width: 12px; }
+  .carrier-heading b { font-size: 10px; }
+  .carrier-heading small { font-size: 8px; }
+  .carrier-heading>span { font-size: 6px; }
+  .carrier-row { min-height: 48px; gap: 5px; padding: 6px; }
+  .carrier-logo { width: 25px; height: 25px; font-size: 7px; }
+  .carrier-detail>b { font-size: 8px; }
+  .carrier-detail em { font-size: 5px; }
+  .carrier-detail small { font-size: 7px; }
+  .carrier-freight, .carrier-margin { font-size: 8px; }
+  .carrier-freight small, .carrier-margin small { font-size: 6px; }
+  .stock-box { padding: 7px; }
+  .stock-box small { font-size: 7px; }
+  .stock-box b { font-size: 9px; }
+  .stock-box span { font-size: 8px; }
+  .inline-note { font-size: 9px; }
+  .decision-card { padding: 15px; }
+  .decision-header small { font-size: 7px; }
+  .decision-header>b { font-size: 7px; }
+  .decision-card h2 { font-size: 23px; }
+  .decision-card>p { font-size: 10px; }
+  .lot-total small { font-size: 7px; }
+  .lot-total strong { font-size: 29px; }
+  .lot-total span { font-size: 9px; }
+  .breakeven>div:first-child, .unit-breakdown>div { font-size: 9px; }
+  .breakeven>small { font-size: 8px; }
+  .unit-breakdown b { font-size: 9px; }
+  .forecast { padding: 13px; }
+  .forecast-title>b { font-size: 10px; }
+  .forecast-title>span { font-size: 6px; }
+  .forecast>p { font-size: 9px; }
+  .forecast-range>div small { font-size: 6px; }
+  .forecast-range>div b { font-size: 13px; }
+  .forecast-range>div span, .histogram-caption, .caveat { font-size: 8px; }
+  .mcp-bridge { padding: 12px; }
+  .mcp-bridge b { font-size: 10px; }
+  .mcp-bridge p { font-size: 8px; }
+  .import-badge, .import-confirm { font-size: 9px; line-height: 1.4; }
+  .impact-hero { min-height: 135px; padding: 18px; }
+  .impact-hero>small { font-size: 7px; }
+  .impact-hero>strong { font-size: 32px; }
+  .impact-hero>p { max-width: 245px; font-size: 8px; line-height: 1.5; }
+  .impact-hero>svg { right: 16px; width: 31px; }
+  .impact-cards, .method-cards { grid-template-columns: 1fr; }
+  .impact-card { padding: 13px; }
+  .impact-card>small { font-size: 10px; }
+  .impact-card>b { font-size: 20px; }
+  .impact-card>p { font-size: 9px; }
+  .table-panel { overflow-x: auto; padding: 13px; }
+  .scenario-table { min-width: 600px; }
+  .scenario-row { font-size: 9px; }
+  .scenario-row.headings { font-size: 7px; }
+  .scenario-row>b { font-size: 9px; }
+  .footnote, .local-note { font-size: 9px; line-height: 1.45; }
+  .history-row { gap: 8px; flex-wrap: wrap; padding: 12px; }
+  .history-name { min-width: 70%; order: 1; }
+  .history-name>b { font-size: 10px; }
+  .history-name small, .stat b { font-size: 9px; }
+  .history-index { order: 0; }
+  .stat { min-width: 28%; order: 2; }
+  .stat small { font-size: 6px; }
+  .history-row>.square-button { margin-left: auto; order: 3; }
+  .method-card { min-height: 0; padding: 14px; }
+  .method-card>b { font-size: 10px; }
+  .method-card>p { font-size: 9px; }
+  .method-card>span { font-size: 7px; }
+  .formula-card { padding: 14px; }
+  .formula-card>div b, .privacy-card b, .safety-card b { font-size: 10px; }
+  .formula-card>div small, .formula-card>p, .privacy-card p, .safety-card p { font-size: 8px; }
+  .formula-card>strong { font-size: 13px; line-height: 1.5; }
+  .privacy-card { padding: 12px; }
+  .safety-card { align-items: flex-start; flex-direction: column; gap: 8px; padding: 12px; }
+  .safety-card a { font-size: 8px; }
+  .importer { padding: 13px; }
+  .importer-head h2 { font-size: 15px; }
+  .importer-head p { font-size: 9px; line-height: 1.45; }
+  .importer textarea { min-height: 110px; font-size: 10px; }
+  .import-buttons { flex-direction: column; }
+  .import-buttons button { width: 100%; }
+  .subpage .page-title { gap: 12px; }
+  .subpage .page-title>.button-dark { align-self: stretch; }
+  .toast { left: 12px; right: 12px; bottom: 12px; justify-content: center; font-size: 10px; }
+  footer { flex-direction: column; gap: 7px; font-size: 7px; }
+}
+
+:focus-visible { outline: 3px solid #a8c96f; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+
+/* Prioriza lectura: las etiquetas auxiliares no bajan de 12 px. */
+@media (min-width: 701px) {
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product-choice { gap: 8px; }
+  .product-name b, .product-cost { font-size: 12px; }
+  .product-name small, .product-cost small { font-size: 11px; }
+  .brand small, .side-label, .side-status p, .side-user small,
+  .source-pill, .eyebrow, .metric>span, .panel-header>span,
+  .product-name small, .product-cost small, .field>em,
+  .place small, .carrier-detail em, .carrier-freight small,
+  .carrier-margin small, .stock-box small, .stock-box span,
+  .decision-header small, .decision-header>b, .lot-total small,
+  .breakeven>small, .forecast-title>span, .forecast-range>div small,
+  .histogram-caption, .caveat, .footnote, .local-note, .stat small,
+  .method-card>span, .formula-card>div small, .formula-card>p,
+  .privacy-card p, .safety-card p, .safety-card a, footer { font-size: 12px; }
+  .panel-header small, .field>small, .carrier-heading small,
+  .carrier-detail small, .decision-card>p, .lot-total span,
+  .forecast>p, .forecast-range>div span, .history-name small,
+  .stat b, .method-card>p, .importer-head p, .import-confirm,
+  .mcp-bridge p, .mcp-quote small { font-size: 13px; }
+  .product-name b, .carrier-detail>b, .carrier-freight,
+  .carrier-margin, .mcp-bridge b, .mcp-quote b { font-size: 14px; }
+}
+
+@media (max-width: 700px) {
+  .brand small, .nav-link, .topbar, .source-pill, .eyebrow,
+  .metric>small, .metric>span, .panel-header>span,
+  .panel-header small, .product-name b, .product-name small,
+  .product-cost, .product-cost small, .field>small, .field>em,
+  .place b, .place select, .place small, .carrier-heading b,
+  .carrier-heading small, .carrier-heading>span, .carrier-detail>b,
+  .carrier-detail em, .carrier-detail small, .carrier-freight,
+  .carrier-margin, .carrier-freight small, .carrier-margin small,
+  .stock-box small, .stock-box b, .stock-box span, .inline-note,
+  .decision-header small, .decision-header>b, .decision-card>p,
+  .lot-total small, .lot-total span, .breakeven>div:first-child,
+  .unit-breakdown>div, .breakeven>small, .unit-breakdown b,
+  .forecast-title>b, .forecast-title>span, .forecast>p,
+  .forecast-range>div small, .forecast-range>div span,
+  .histogram-caption, .caveat, .mcp-bridge b, .mcp-bridge p,
+  .import-badge, .import-confirm, .impact-hero>small,
+  .impact-hero>p, .impact-card>small, .impact-card>p,
+  .scenario-row, .scenario-row.headings, .scenario-row>b,
+  .footnote, .local-note, .history-name>b, .history-name small,
+  .stat b, .stat small, .method-card>b, .method-card>p,
+  .method-card>span, .formula-card>div b, .formula-card>div small,
+  .formula-card>p, .privacy-card b, .privacy-card p,
+  .safety-card b, .safety-card p, .safety-card a,
+  .importer-head p, .toast, footer { font-size: 12px; }
+  .nav-link { min-height: 44px; padding-inline: 12px; }
+  .metric { min-height: 70px; }
+  .metric>b { font-size: 19px; }
+  .product-grid { grid-template-columns: 1fr; }
+  .carrier-row { min-height: 58px; gap: 8px; padding: 8px; }
+  .carrier-logo { width: 30px; height: 30px; font-size: 10px; }
+  .place { min-height: 56px; }
+  .place small { font-size: 11px; }
+  .impact-hero>strong { font-size: 36px; }
+  .forecast-range>div b { font-size: 15px; }
+  .scenario-table { min-width: 680px; }
+  .importer textarea { font-size: 13px; }
+}
